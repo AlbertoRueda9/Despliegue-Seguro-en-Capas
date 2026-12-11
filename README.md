@@ -1,4 +1,4 @@
-# Despliegue seguro en capas con Docker Compose – DAW 0614
+# Despliegue seguro en capas con Docker Compose 
 
 Infraestructura de producción para el microservicio `app.daw.local` en dos capas: un proxy inverso Nginx con HTTPS como único punto de entrada y un servidor de aplicaciones Node.js/Express aislado en una red interna de Docker.
 
